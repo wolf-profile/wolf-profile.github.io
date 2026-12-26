@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
-<rect width="1280" height="720" fill="#292d27"/>
-<circle cx="640" cy="340" r="180" fill="none" stroke="#55584e" stroke-width="1"/>
-<circle cx="640" cy="340" r="230" fill="none" stroke="#41463e" stroke-width="1"/>
-<text x="640" y="330" text-anchor="middle" fill="#e8e4da" font-family="Georgia,serif" font-size="76">PROJECT</text>
-<text x="640" y="395" text-anchor="middle" fill="#c2a17b" font-family="Arial,sans-serif" font-size="22" letter-spacing="8">DEMONSTRATION</text>
-<text x="640" y="610" text-anchor="middle" fill="#a9aa9f" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">GAO DANDAN · PORTFOLIO</text>
-</svg>
