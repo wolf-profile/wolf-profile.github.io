@@ -1,0 +1,1 @@
+const toggle=document.getElementById('language');let lang='zh';toggle.addEventListener('click',()=>{lang=lang==='zh'?'en':'zh';document.documentElement.lang=lang==='zh'?'zh-CN':'en';document.querySelectorAll('[data-zh][data-en]').forEach(el=>{el.innerHTML=el.dataset[lang]});toggle.textContent=lang==='zh'?'EN / 中':'中 / EN';});
