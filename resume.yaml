@@ -1,0 +1,392 @@
+common:
+  name: 高丹丹
+  phone: '17791512205'
+  phone_uri: tel:17791512205
+  email: 1094667246@qq.com
+  email_uri: mailto:1094667246@qq.com
+  location: 杭州
+  portrait: assets/portrait.jpg
+  video: assets/project-demo.mp4
+  video_poster: assets/video-cover.svg
+  copy_001:
+    zh: 关于
+    en: About
+  copy_002:
+    zh: 教育
+    en: Education
+  copy_003:
+    zh: 经历
+    en: Journey
+  copy_004:
+    zh: 联系
+    en: Contact
+  copy_005:
+    zh: 毕业于西安工业大学数学与应用数学专业。重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。
+    en: A graduate of Xi’an Technological University with a degree in Mathematics and Applied Mathematics. I focus on understanding the practical problems behind requirements and use clear documentation and verifiable results to support collaboration.
+  copy_006:
+    zh: 查看项目
+    en: Explore Projects
+  copy_007:
+    zh: 联系我 ↗
+    en: Get in touch ↗
+  copy_008:
+    zh: 个人简介
+    en: About Me
+  copy_009:
+    zh: 我相信清晰的思考、持续的学习和可靠的执行。
+    en: I value clear thinking, continuous learning, and reliable execution.
+  copy_010:
+    zh: 所在地
+    en: Location
+  copy_011:
+    zh: 学历
+    en: Degree
+  copy_012:
+    zh: 本科 · 统招
+    en: Bachelor's Degree · Full-time Undergraduate Program
+  copy_013:
+    zh: 专业
+    en: Major
+  copy_014:
+    zh: 数学与应用数学
+    en: Mathematics and Applied Mathematics
+  copy_015:
+    zh: 沟通协作
+    en: Communication & Collaboration
+  copy_016:
+    zh: 跨团队沟通熟练
+    en: Effective Communication & Collaboration
+  copy_017:
+    zh: 教育经历
+    en: Education
+  copy_018:
+    zh: 西安工业大学
+    en: Xi’an Technological University
+  copy_019:
+    zh: 本科 · 数学与应用数学 · 统招
+    en: Bachelor's Degree · Mathematics and Applied Mathematics
+  copy_020:
+    zh: 期待交流
+    en: Let's connect.
+  copy_021:
+    zh: 杭州 · 中国
+    en: Hangzhou · China
+  copy_022:
+    zh: html
+    en: HTML
+  copy_023:
+    zh: 高丹丹 | Personal Portfolio
+    en: Dandan Gao | Personal Portfolio
+  copy_024:
+    zh: WOLF
+    en: WOLF
+  copy_025:
+    zh: .
+    en: .
+  copy_026:
+    zh: EN / 中
+    en: EN / 中
+  copy_027:
+    zh: ↓ 下载简历
+    en: ↓ DOWNLOAD RESUME
+  copy_028:
+    zh: 01 / PORTFOLIO
+    en: 01 / PORTFOLIO
+  copy_029:
+    zh: 高丹丹
+    en: Dandan Gao
+  copy_030:
+    zh: HANGZHOU · CHINA
+    en: HANGZHOU · CHINA
+  copy_031:
+    zh: 02 / ABOUT
+    en: 02 / ABOUT
+  copy_032:
+    zh: 杭州 · Hangzhou
+    en: 杭州 · Hangzhou
+  copy_033:
+    zh: 03 / EDUCATION
+    en: 03 / EDUCATION
+  copy_034:
+    zh: 2016.06 — 2020.06
+    en: 2016.06 — 2020.06
+  copy_035:
+    zh: '01'
+    en: '01'
+  copy_036:
+    zh: '02'
+    en: '02'
+  copy_037:
+    zh: '03'
+    en: '03'
+  copy_038:
+    zh: 2022.08 — 2025.04
+    en: 2022.08 — 2025.04
+  copy_039:
+    zh: 07 / CONTACT
+    en: 07 / CONTACT
+  copy_040:
+    zh: T  177 9151 2205
+    en: T  177 9151 2205
+  copy_041:
+    zh: E  1094667246@qq.com
+    en: E  1094667246@qq.com
+  copy_042:
+    zh: © 2026 GAO DANDAN · PERSONAL PORTFOLIO
+    en: © 2026 GAO DANDAN · PERSONAL PORTFOLIO
+pages:
+  civil:
+    resume:
+      href: assets/resume-civil.pdf
+      filename: 高丹丹-公考简历.pdf
+    copy_005:
+      zh: 数学和计算机背景 · 持续学习
+      en: Mathematics & Computer Skills· Continuous Learning
+    copy_011:
+      zh: 在学习和工作中，我重视逻辑分析、信息整理与沟通协作；面对任务时，倾向于先理解实际需求，再拆解问题、制定步骤，并通过结果检查完成情况。
+      en: I value logical analysis, information organization, and collaboration. I first clarify the actual need, then break
+        the task into steps and check the outcome.
+    copy_022:
+      zh: 学业成绩
+      en: Academic Performance
+    copy_023:
+      zh: 专业排名前 5%
+      en: Ranked in the Top 5% of the Major
+    copy_024:
+      zh: 专业基础
+      en: Core Courses
+    copy_025:
+      zh: 数学分析 · 高等代数 · 概率论与数理统计 · 数值分析
+      en: Mathematical Analysis · Advanced Algebra · Statistics · Numerical Analysis
+    copy_026:
+      zh: 计算机能力
+      en: Computer Skills
+    copy_027:
+      zh: 全国计算机等级考试二级
+      en: National Computer Rank Examination Level 2
+    copy_028:
+      zh: 英语能力
+      en: English
+    copy_029:
+      zh: 大学英语四级（CET-4）
+      en: College English Test (CET-4)
+    copy_030:
+      zh: 学习经历
+      en: Learning Journey
+    copy_031:
+      zh: 自主学习 · 公务员考试备考
+      en: Independent Study · Civil Service Examination Preparation
+    copy_032:
+      zh: 持续进行模块化学习、练习与复盘
+      en: Structured study, practice, and review
+    copy_033:
+      zh: 基础模块
+      en: Core Modules
+    copy_034:
+      zh: 约 3 个月：言语理解、常识判断、判断推理等模块的系统学习与练习。
+      en: Approximately 3 months of systematic study and practice in verbal comprehension, general knowledge, and logical reasoning.
+    copy_035:
+      zh: 数量与资料分析
+      en: Quantitative & Data Analysis
+    copy_036:
+      zh: 约 5 个月：资料分析练习用时约 20–30 分钟，正确率约 80%；持续训练数量关系。
+      en: Approximately 5 months of practice. Data interpretation exercises take around 20–30 minutes, with an accuracy rate of approximately 80%. Continued practice in quantitative reasoning.
+
+    copy_037:
+      zh: 申论学习
+      en: Essay Writing
+    copy_038:
+      zh: 围绕材料阅读、归纳概括、综合分析、提出对策及应用文写作开展学习与练习，训练信息提取、逻辑组织和文字表达能力。
+      en: Studied and practiced reading comprehension, summarization, comprehensive analysis, problem-solving, and practical writing, developing skills in information extraction, logical organization, and written communication.
+    copy_039:
+      zh: 阶段性复盘
+      en: Progress Review
+    copy_040:
+      zh: 2026 年国家及浙江省考预测成绩 50+。复盘发现，曾在数量关系、常识等模块投入较多时间，后续将进一步优化模块时间分配与备考策略。
+      en: Achieved practice scores of 50+ in preparation for the 2026 national and Zhejiang provincial civil service examinations.
+    copy_041:
+      zh: 学习与实践记录
+      en: LEARNING & PRACTICE
+    copy_042:
+      zh: 技能与自我评价
+      en: Skills & Values
+    copy_043:
+      zh: 跨团队沟通
+      en: Cross-functional Communication
+    copy_044:
+      zh: 能够围绕共同目标同步信息、澄清问题并推进协作。
+      en: Able to align information, clarify issues, and support collaboration toward shared goals.
+    copy_045:
+      zh: 逻辑与分析
+      en: Logical Analysis
+    copy_046:
+      zh: 数学专业训练形成的结构化思考与分析习惯。
+      en: Structured thinking and analytical habits developed through mathematical training.
+    copy_047:
+      zh: 文档与执行
+      en: Documentation & Execution
+    copy_048:
+      zh: 重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。
+      en: Focus on the real need behind requirements; use clear documentation and verifiable outcomes to move work forward.
+    copy_049:
+      zh: 平时泛读历史、文学与名著，保持对不同领域的兴趣。
+      en: I enjoy broad reading in history, literature, and classic works, and remain curious about different fields.
+    copy_066:
+      zh: 04 / LEARNING JOURNEY
+      en: 04 / LEARNING JOURNEY
+    copy_067:
+      zh: 考公经历
+      en: Civil Service Examination Preparation
+    copy_068:
+      zh: 2026.01 — 至今
+      en: Jan 2026 — Present
+    copy_072:
+      zh: 视频展示
+      en: Project Video
+    copy_073:
+      zh: 您的浏览器不支持 HTML5 视频。
+      en: Your browser does not support HTML5 video.
+    copy_074:
+      zh: 工作经历
+      en: Work Experience
+    copy_075:
+      zh: 2025.07 — 2026.02
+      en: Jul 2025 — Feb 2026
+    copy_076:
+      zh: 航天时代低空科技有限公司（杭州） · 测试开发工程师
+      en: Aerospace Era Low Altitude Technology Co., Ltd
+    copy_077:
+      zh: 参与低空飞行申报系统测试，负责需求分析、测试文档整理、问题跟踪及团队协作。
+      en: Participated in testing a low-altitude flight application system, with responsibilities including requirement analysis, test documentation, issue tracking, and team collaboration.
+    copy_079:
+      zh: 杭州五色云网络有限公司 · 测试工程师
+      en: Hangzhou Wuseyun · Software Test Engineer
+    copy_080:
+      zh: 参与电商投放广告web平台测试，负责业务流程验证、资料整理、问题反馈及进度跟进。
+      en: Participated in testing an e-commerce advertising platform, including business workflow validation, documentation, issue reporting, and progress tracking.
+
+    copy_081:
+      zh: 06 / SKILLS & VALUES
+      en: 06 / SKILLS & VALUES
+    copy_085:
+      zh: PERSONAL INTEREST
+      en: PERSONAL INTEREST
+  test:
+    resume:
+      href: assets/resume-test.pdf
+      filename: 高丹丹-测试个人简历.pdf
+    copy_005:
+      zh: 数学和软件测试背景 · 持续学习 · 认真解决问题
+      en: Mathematics & Software Testing Background · Continuous Learning · Practical Problem Solving
+    copy_011:
+      zh: 本科就读于西安工业大学数学与应用数学专业。在学习和工作中，我重视逻辑分析、信息整理与沟通协作；面对任务时，倾向于先理解实际需求，再拆解问题、制定步骤，并通过结果检查完成情况。
+      en: I earned a bachelor's degree in Mathematics and Applied Mathematics from Xi’an Technological University. I value
+        logical analysis, information organization, and collaboration. I first clarify the actual need, then break the task
+        into steps and check the outcome.
+    copy_022:
+      zh: 学业成绩：专业排名前5%
+      en: "Academic Performance: Ranked in the Top 5% of the Major"
+    copy_023:
+      zh: 专业基础：学习数学分析、高等代数、概率论与数理统计、数值分析等课程。
+      en: "Core Courses: Mathematical Analysis, Advanced Algebra, Probability and Mathematical Statistics, Numerical Analysis, and other related subjects."
+
+    copy_024:
+      zh: 计算机能力：全国计算机等级考试二级
+      en: "Computer Skills: National Computer Rank Examination Level 2"
+    copy_025:
+      zh: 英语能力：大学英语四级（CET-4）
+      en: "English Proficiency: CET-4"
+    copy_026:
+      zh: 工作经历
+      en: Work Experience
+    copy_027:
+      zh: 三年多软件测试与项目协作经验，涉及无人机业务系统及电商广告投放平台。
+      en: Over three years of experience in software testing and project collaboration, covering UAV business systems and e-commerce advertising platforms.
+
+    copy_028:
+      zh: 航天时代低空科技有限公司
+      en: Aerospace Era Low Altitude Technology Co., Ltd
+    copy_029:
+      zh: 测试开发工程师 · 九天驭航无人机飞行申报系统
+      en: Test Development Engineer · Jiutian Yuhang UAV Flight Application System
+    copy_030:
+      zh: 测试设计与功能验证
+      en: Test Design & Functional Validation
+    copy_031:
+      zh: 参与需求分析及测试方案设计，围绕业务流程开展功能测试与异常场景测试，编写和维护测试用例。
+      en: Participated in requirement analysis and test planning, conducted functional and exception scenario testing based on business workflows, and created and maintained test cases.
+
+    copy_032:
+      zh: 自动化与数据验证
+      en: Test Automation & Data Validation
+    copy_033:
+      zh: 使用 Python、Pytest 等工具开展自动化测试，通过接口请求与响应、系统日志及 MySQL 查询核对业务数据和状态流转。
+      en: Used Python, Pytest, and other tools for test automation. Verified business data and status transitions through API requests and responses, system logs, and MySQL queries.
+
+    copy_034:
+      zh: 缺陷跟踪与协作
+      en: Defect Tracking & Collaboration
+    copy_035:
+      zh: 跟踪缺陷从发现、复现、提交到修复验证的完整过程，协助开发人员定位问题，并使用 Allure 整理测试结果。
+      en: Managed the defect lifecycle from discovery and reproduction to reporting and fix verification, assisted developers in troubleshooting, and used Allure to organize test results.
+
+    copy_036:
+      zh: 杭州五色云科技有限公司
+      en: Hangzhou Wuseyun Technology Co., Ltd.
+    copy_037:
+      zh: 软件测试工程师 · 电商广告投放平台
+      en: Software Test Engineer · E-commerce Advertising Platform
+    copy_038:
+      zh: 功能与版本测试
+      en: Functional & Regression Testing
+    copy_039:
+      zh: 参与版本发布前的功能测试与回归测试，围绕广告账户、推广计划、广告素材及投放等业务模块开展验证。
+      en: Conducted functional and regression testing before software releases, covering advertising accounts, campaigns, ad creatives, and advertising delivery workflows.
+    copy_040:
+      zh: 自动化与问题排查
+      en: Test Automation & Troubleshooting
+    copy_041:
+      zh: 维护自动化测试脚本，结合接口请求、日志及数据库信息排查业务异常，验证问题修复情况。
+      en: Maintained automated test scripts and investigated business issues using API requests, system logs, and database records. Verified subsequent fixes.
+    copy_042:
+      zh: 团队协作
+      en: Team Collaboration
+    copy_043:
+      zh: 与开发人员沟通问题复现条件、异常表现及验证结果，配合完成缺陷跟踪和版本质量检查。
+      en: Communicated reproduction steps, issue symptoms, and verification results with developers, supporting defect tracking and release quality assurance.
+    copy_044:
+      zh: 技能与优势
+      en: Skills & Strengths
+    copy_045:
+      zh: 办公与数据处理
+      en: Office & Data Processing
+    copy_046:
+      zh: Excel、SQL、MySQL，能够进行数据整理、查询与核对。
+      en: Excel, SQL, and MySQL for data organization, querying, and verification.
+    copy_047:
+      zh: 编程与测试工具
+      en: Programming & Testing Tools
+    copy_048:
+      zh: Python、Pytest、Selenium、Playwright，具备自动化测试及问题排查经验。
+      en: Python, Pytest, Selenium, and Playwright; experienced in test automation and troubleshooting.
+    copy_049:
+      zh: 系统与沟通能力
+      en: Systems & Communication
+    copy_050:
+      zh: 熟悉 Linux 基础操作，能够进行跨团队沟通、文档整理与任务跟进。
+      en: Familiar with Linux fundamentals, cross-functional communication, documentation, and task follow-up.
+    copy_051:
+      zh: 英语：大学英语四级；具备英文资料阅读与基础书面表达能力。
+      en: 'English: CET-4; capable of reading English materials and basic written communication.'
+    copy_068:
+      zh: 04 / WORK EXPERIENCE
+      en: 04 / WORK EXPERIENCE
+    copy_069:
+      zh: 2025.07 — 2026.02
+      en: 2025.07 — 2026.02
+    copy_075:
+      zh: 05 / SKILLS & STRENGTHS
+      en: 05 / SKILLS & STRENGTHS
+    copy_079:
+      zh: LANGUAGE
+      en: LANGUAGE
