@@ -5,7 +5,7 @@ common:
   email: 1094667246@qq.com
   email_uri: mailto:1094667246@qq.com
   location: 杭州
-  portrait: assets/portrait.jpg
+  portrait: assets/portrait.webp
   video: assets/project-demo.mp4
   video_poster: assets/video-cover.svg
   copy_001:
