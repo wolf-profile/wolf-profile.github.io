@@ -1,147 +1,231 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="高丹丹的个人简历与项目作品集">
-  <meta name="theme-color" content="#f6f4ef">
-  <title>高丹丹 | Personal Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WOLF. — 高丹丹</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #EAF5FA;
+      --bg-soft: #F4FAFC;
+      --white: #FFFFFF;
+      --text: #15191C;
+      --body: #39474E;
+      --muted: #64747C;
+      --orange: #FF7414;
+      --pink: #ED429D;
+      --purple: #9846B4;
+      --blue: #55B9E8;
+      --line: #CFE0E8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "DM Sans", "Noto Sans SC", "Microsoft YaHei",
+                   "PingFang SC", Arial, sans-serif;
+    }
+
+    .page {
+      min-height: 100vh;
+      padding: 34px 7%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: -1.5px;
+    }
+
+    .logo span,
+    .name span {
+      color: var(--pink);
+    }
+
+    .edition {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7%;
+      max-width: 1180px;
+      width: 100%;
+      margin: 55px auto;
+    }
+
+    .intro {
+      flex: 0 0 38%;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      margin-bottom: 22px;
+    }
+
+    .name {
+      font-size: clamp(48px, 6vw, 78px);
+      font-weight: 700;
+      letter-spacing: -3px;
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      margin-top: 18px;
+      color: var(--body);
+      font-size: 13px;
+      letter-spacing: 4px;
+    }
+
+    .image-area {
+      flex: 1;
+      max-width: 570px;
+      aspect-ratio: 4 / 5;
+      background: var(--bg-soft);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .image-area img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* 图片尚未放入时显示的占位设计 */
+    .image-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background:
+        radial-gradient(circle at 70% 25%, #FFFFFF 0, transparent 35%),
+        linear-gradient(145deg, #F4FAFC, #D8EDF6);
+      color: var(--muted);
+    }
+
+    .image-placeholder .symbol {
+      font-size: 76px;
+      font-weight: 700;
+      letter-spacing: -8px;
+      color: var(--blue);
+      opacity: 0.8;
+    }
+
+    .image-placeholder p {
+      margin-top: 18px;
+      font-size: 10px;
+      letter-spacing: 3px;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 1px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 700px) {
+      .page {
+        padding: 25px 7%;
+      }
+
+      main {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+        margin: 55px auto 40px;
+      }
+
+      .intro {
+        flex: auto;
+      }
+
+      .name {
+        font-size: 52px;
+      }
+
+      .image-area {
+        width: 100%;
+        max-width: none;
+        aspect-ratio: 4 / 5;
+      }
+
+      footer {
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="topbar">
-  <a class="brand" href="#home">GD<span>.</span></a>
-  <nav>
-    <a href="#about" data-zh="关于" data-en="About">关于</a>
-    <a href="#education" data-zh="教育" data-en="Education">教育</a>
-    <a href="#journey" data-zh="经历" data-en="Journey">经历</a>
-    <a href="#projects" data-zh="项目" data-en="Projects">项目</a>
-    <a href="#contact" data-zh="联系" data-en="Contact">联系</a>
-  </nav>
-  <button id="language" class="language">EN / 中</button>
-</header>
+  <div class="page">
 
-<main id="home">
-  <section class="hero wrap">
-    <div class="hero-copy">
-      <p class="kicker" data-zh="个人简历 · 作品集" data-en="PERSONAL PROFILE · PORTFOLIO">个人简历 · 作品集</p>
-      <h1>高丹丹<span class="period">.</span></h1>
-      <p class="hero-line" data-zh="数学背景 · 持续学习 · 认真解决问题" data-en="Mathematics · Continuous Learning · Practical Problem Solving">数学背景 · 持续学习 · 认真解决问题</p>
-      <p class="intro" data-zh="毕业于西安工业大学数学与应用数学专业。重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。" data-en="A Mathematics and Applied Mathematics graduate from Xi’an Technological University. I focus on the real problem behind each requirement and value clear documentation and verifiable outcomes.">毕业于西安工业大学数学与应用数学专业。重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。</p>
-      <div class="actions">
-        <a class="button dark" href="#projects" data-zh="查看项目" data-en="Explore Projects">查看项目</a>
-        <a class="underlink" href="#contact" data-zh="联系我 ↗" data-en="Get in touch ↗">联系我 ↗</a>
-      </div>
-    </div>
-    <aside class="portrait-area">
-      <div class="portrait-placeholder">
-        <span class="portrait-mark">GD</span>
-        <small data-zh="在此放置简历照片" data-en="ADD YOUR PORTRAIT HERE">在此放置简历照片</small>
-      </div>
-      <p class="side-note">HANGZHOU · CHINA</p>
-    </aside>
-    <div class="hero-foot"><span>CURRICULUM VITAE / 2026</span><span data-zh="向下探索 ↓" data-en="SCROLL TO EXPLORE ↓">向下探索 ↓</span></div>
-  </section>
+    <header>
+      <div class="logo">WOLF<span>.</span></div>
+      <div class="edition">PERSONAL SPACE · 2026</div>
+    </header>
 
-  <section class="statement">
-    <div class="wrap statement-grid">
-      <p class="kicker">01 / PROFILE</p>
-      <h2 data-zh="保持好奇，认真理解问题，并把事情一步一步做好。" data-en="Stay curious, understand the problem, and make steady progress.">保持好奇，认真理解问题，并把事情一步一步做好。</h2>
-    </div>
-  </section>
+    <main>
+      <section class="intro">
+        <div class="eyebrow">HELLO, I'M</div>
+        <h1 class="name">高丹丹<span>.</span></h1>
+        <p class="subtitle">PERSONAL PORTFOLIO</p>
+      </section>
 
-  <section class="wrap section" id="about">
-    <div class="section-title"><p class="kicker">02 / ABOUT</p><h2 data-zh="个人简介" data-en="About Me">个人简介</h2></div>
-    <div class="about-grid">
-      <p class="lead" data-zh="我相信清晰的思考、持续的学习和可靠的执行。" data-en="I value clear thinking, continuous learning, and reliable execution.">我相信清晰的思考、持续的学习和可靠的执行。</p>
-      <div class="body">
-        <p data-zh="本科就读于西安工业大学数学与应用数学专业。在学习和工作中，我重视逻辑分析、信息整理与沟通协作；面对任务时，倾向于先理解实际需求，再拆解问题、制定步骤，并通过结果检查完成情况。" data-en="I earned a bachelor's degree in Mathematics and Applied Mathematics from Xi’an Technological University. I value logical analysis, information organization, and collaboration. I first clarify the actual need, then break the task into steps and check the outcome.">本科就读于西安工业大学数学与应用数学专业。在学习和工作中，我重视逻辑分析、信息整理与沟通协作；面对任务时，倾向于先理解实际需求，再拆解问题、制定步骤，并通过结果检查完成情况。</p>
-        <div class="facts">
-          <div><span data-zh="所在地" data-en="Location">所在地</span><strong>杭州 · Hangzhou</strong></div>
-          <div><span data-zh="学历" data-en="Degree">学历</span><strong data-zh="本科 · 统招" data-en="Bachelor's Degree">本科 · 统招</strong></div>
-          <div><span data-zh="专业" data-en="Major">专业</span><strong data-zh="数学与应用数学" data-en="Mathematics and Applied Mathematics">数学与应用数学</strong></div>
-          <div><span data-zh="沟通协作" data-en="Collaboration">沟通协作</span><strong data-zh="跨团队沟通熟练" data-en="Cross-functional communication">跨团队沟通熟练</strong></div>
+      <div class="image-area">
+        <!-- 以后将图片放入 assets 文件夹，取消下面 img 的注释即可 -->
+        <img src="assets/cover.jpg" alt="个人主页封面"> 
+        <div class="image-placeholder">
+          <div class="symbol">W.</div>
+          <p>IMAGE PLACEHOLDER</p>
         </div>
       </div>
-    </div>
-  </section>
+    </main>
 
-  <section class="section tinted" id="education">
-    <div class="wrap">
-      <div class="section-title"><p class="kicker">03 / EDUCATION</p><h2 data-zh="教育经历" data-en="Education">教育经历</h2></div>
-      <article class="record">
-        <div class="record-date">2016.06 — 2020.06</div>
-        <div><h3 data-zh="西安工业大学" data-en="Xi’an Technological University">西安工业大学</h3>
-          <p class="muted" data-zh="本科 · 数学与应用数学 · 统招" data-en="Bachelor's Degree · Mathematics and Applied Mathematics">本科 · 数学与应用数学 · 统招</p>
-        </div>
-      </article>
-    </div>
-  </section>
+    <footer>
+      <span>© 2026 WOLF.</span>
+      <span>HANGZHOU, CHINA</span>
+    </footer>
 
-  <section class="wrap section" id="journey">
-    <div class="section-title"><p class="kicker">04 / LEARNING JOURNEY</p><h2 data-zh="学习经历" data-en="Learning Journey">学习经历</h2>
-      <p class="section-note" data-zh="将备考经历作为阶段性学习项目呈现，而非正式工作经历。" data-en="Presented as a focused period of independent study, rather than formal employment.">将备考经历作为阶段性学习项目呈现，而非正式工作经历。</p>
-    </div>
-    <article class="record">
-      <div class="record-date">2026.01 — 至今</div>
-      <div class="record-detail">
-        <h3 data-zh="自主学习 · 公务员考试备考" data-en="Independent Study · Civil Service Examination Preparation">自主学习 · 公务员考试备考</h3>
-        <p class="muted" data-zh="持续进行模块化学习、练习与复盘" data-en="Structured study, practice, and review">持续进行模块化学习、练习与复盘</p>
-        <div class="study-columns">
-          <div><b>01</b><h4 data-zh="基础模块" data-en="Core Modules">基础模块</h4><p data-zh="约 3 个月：言语理解、常识判断、判断推理等模块的系统学习与练习。" data-en="Approx. 3 months: systematic study and practice in verbal reasoning, general knowledge, and logical reasoning.">约 3 个月：言语理解、常识判断、判断推理等模块的系统学习与练习。</p></div>
-          <div><b>02</b><h4 data-zh="数量与资料分析" data-en="Quantitative & Data Analysis">数量与资料分析</h4><p data-zh="约 5 个月：资料分析练习用时约 20–30 分钟，正确率约 80%；持续训练数量关系。" data-en="Approx. 5 months: data-analysis exercises in 20–30 minutes at around 80% accuracy, alongside quantitative reasoning practice.">约 5 个月：资料分析练习用时约 20–30 分钟，正确率约 80%；持续训练数量关系。</p></div>
-        </div>
-        <div class="result-note"><span data-zh="阶段性复盘" data-en="Progress Review">阶段性复盘</span><p data-zh="2026 年国家及浙江省考预测成绩 50+。复盘发现，曾在数量关系、常识等模块投入较多时间，后续将进一步优化模块时间分配与备考策略。" data-en="A predicted score above 50 in 2026 national and Zhejiang provincial exam practice. My review suggests that I spent too much time on some lower-return sections; I will continue optimizing study allocation and strategy.">2026 年国家及浙江省考预测成绩 50+。复盘发现，曾在数量关系、常识等模块投入较多时间，后续将进一步优化模块时间分配与备考策略。</p></div>
-      </div>
-    </article>
-  </section>
-
-  <section class="section tinted" id="projects">
-    <div class="wrap">
-      <div class="section-title"><p class="kicker">05 / PROJECTS</p><h2 data-zh="项目展示" data-en="Projects">项目展示</h2>
-        <p class="section-note" data-zh="在这里介绍项目背景、解决的问题、你的具体工作和最终结果。下方预留本地录制视频播放器。" data-en="Describe each project's context, the problem, your contribution, and the outcome. A local video player is included below.">在这里介绍项目背景、解决的问题、你的具体工作和最终结果。下方预留本地录制视频播放器。</p>
-      </div>
-      <article class="project">
-        <div class="project-top"><span>PROJECT 01</span><span data-zh="项目演示视频" data-en="PROJECT DEMO VIDEO">项目演示视频</span></div>
-        <h3 data-zh="项目名称（待补充）" data-en="Project Title (To Be Added)">项目名称（待补充）</h3>
-        <p data-zh="请将项目名称、项目目标、使用工具、个人负责内容和成果补充在这里。建议用 2–4 句话说明你解决了什么问题、如何完成，以及结果如何。" data-en="Add the project name, objective, tools, your contribution, and outcome here. In 2–4 sentences, explain the problem, your approach, and the result.">请将项目名称、项目目标、使用工具、个人负责内容和成果补充在这里。建议用 2–4 句话说明你解决了什么问题、如何完成，以及结果如何。</p>
-        <div class="video-shell">
-          <video controls playsinline preload="metadata" poster="assets/video-cover.svg">
-            <source src="assets/project-demo.mp4" type="video/mp4">
-            您的浏览器不支持 HTML5 视频。
-          </video>
-          <div class="video-help" data-zh="将本地录制视频命名为 project-demo.mp4，放入 assets 文件夹即可。" data-en="Name your local recording project-demo.mp4 and place it in the assets folder.">将本地录制视频命名为 project-demo.mp4，放入 assets 文件夹即可。</div>
-        </div>
-      </article>
-      <p class="privacy-tip" data-zh="公开前请检查视频，遮挡真实姓名、手机号、客户信息、内部系统地址、账号及其他敏感内容。" data-en="Before publishing, blur personal phone numbers, client data, internal URLs, account details, and other confidential information in the video.">公开前请检查视频，遮挡真实姓名、手机号、客户信息、内部系统地址、账号及其他敏感内容。</p>
-    </div>
-  </section>
-
-  <section class="wrap section" id="skills">
-    <div class="section-title"><p class="kicker">06 / SKILLS & VALUES</p><h2 data-zh="技能与自我评价" data-en="Skills & Values">技能与自我评价</h2></div>
-    <div class="skills-grid">
-      <div><span class="skill-index">01</span><h3 data-zh="跨团队沟通" data-en="Cross-functional Communication">跨团队沟通</h3><p data-zh="能够围绕共同目标同步信息、澄清问题并推进协作。" data-en="Able to align information, clarify issues, and support collaboration toward shared goals.">能够围绕共同目标同步信息、澄清问题并推进协作。</p></div>
-      <div><span class="skill-index">02</span><h3 data-zh="逻辑与分析" data-en="Logical Analysis">逻辑与分析</h3><p data-zh="数学专业训练形成的结构化思考与分析习惯。" data-en="Structured thinking and analytical habits developed through mathematical training.">数学专业训练形成的结构化思考与分析习惯。</p></div>
-      <div><span class="skill-index">03</span><h3 data-zh="文档与执行" data-en="Documentation & Execution">文档与执行</h3><p data-zh="重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。" data-en="Focus on the real need behind requirements; use clear documentation and verifiable outcomes to move work forward.">重视需求背后的实际问题，习惯用清晰的文档与可验证的结果推进协作。</p></div>
-    </div>
-    <div class="reading"><span class="kicker">PERSONAL INTEREST</span><p data-zh="平时泛读历史、文学与名著，保持对不同领域的兴趣。" data-en="I enjoy broad reading in history, literature, and classic works, and remain curious about different fields.">平时泛读历史、文学与名著，保持对不同领域的兴趣。</p></div>
-  </section>
-
-  <footer id="contact">
-    <div class="wrap footer-inner">
-      <p class="kicker">07 / CONTACT</p><h2 data-zh="期待交流。" data-en="Let's connect.">期待交流。</h2>
-      <div class="contact-list">
-        <a href="tel:17791512205">T&nbsp; 177 9151 2205</a>
-        <a href="mailto:1094667246@qq.com">E&nbsp; 1094667246@qq.com</a>
-        <span data-zh="杭州 · 中国" data-en="Hangzhou · China">杭州 · 中国</span>
-      </div>
-      <div class="copyright">© 2026 GAO DANDAN · PERSONAL PORTFOLIO</div>
-    </div>
-  </footer>
-</main>
-<script src="script.js"></script>
+  </div>
 </body>
 </html>
