@@ -1,0 +1,10 @@
+
+{
+  "$schema": "https://schema.cloudflare.com/wrangler/config-schema.json",
+  "name": "wolf-profile-github-io",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  }
+}
